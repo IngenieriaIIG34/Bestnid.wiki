@@ -1,1 +1,1 @@
-Welcome to the Bestnid wiki!
+Bienvenidos a la wiki de Bestnid!
